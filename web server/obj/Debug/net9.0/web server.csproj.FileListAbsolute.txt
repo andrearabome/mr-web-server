@@ -1,0 +1,24 @@
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/appsettings.Development.json
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/appsettings.json
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/web server.staticwebassets.endpoints.json
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/web server
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/web server.deps.json
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/web server.runtimeconfig.json
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/web server.dll
+/Users/andrearabome/Desktop/webmaster/web server/bin/Debug/net9.0/web server.pdb
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.AssemblyInfoInputs.cache
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.AssemblyInfo.cs
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.csproj.CoreCompileInputs.cache
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.MvcApplicationPartsAssemblyInfo.cache
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.sourcelink.json
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/scopedcss/bundle/web server.styles.css
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/staticwebassets.build.json
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/staticwebassets.development.json
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.dll
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/refint/web server.dll
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.pdb
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/web server.genruntimeconfig.cache
+/Users/andrearabome/Desktop/webmaster/web server/obj/Debug/net9.0/ref/web server.dll
